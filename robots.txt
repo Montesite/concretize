@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://concretize.com.br/sitemap.xml

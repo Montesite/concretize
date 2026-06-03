@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vitrine Online — Concretize Revestimentos Especiais</title>
+  <meta name="description" content="Catálogo online da Concretize Revestimentos Especiais. Consulte produtos, preços e disponibilidade em tempo real.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --petroleum:      #4F6272;
+      --petroleum-dark: #3A4D5E;
+      --gold:           #C9A534;
+      --gold-dark:      #A88828;
+      --white:          #FFFFFF;
+      --header-h:       80px;
+      --font-display:   'Raleway', sans-serif;
+      --font-body:      'Inter', sans-serif;
+      --radius:         6px;
+      --transition:     .3s ease;
+    }
+
+    /* Sem scroll — iframe ocupa todo o espaço restante */
+    html {
+      height: 100%;
+      overflow: hidden;
+    }
+
+    body {
+      height: 100%;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      font-family: var(--font-body);
+      background: var(--petroleum-dark);
+    }
+
+    /* ===== HEADER ===== */
+    #header {
+      flex-shrink: 0;
+      height: var(--header-h);
+      background: var(--petroleum-dark);
+      display: flex;
+      align-items: center;
+      box-shadow: 0 2px 16px rgba(0,0,0,.3);
+      position: relative;
+      z-index: 10;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    #header .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .header-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+      text-decoration: none;
+    }
+
+    .header-logo img {
+      height: 52px;
+      width: 52px;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+
+    .header-logo-text {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--gold);
+      line-height: 1.1;
+      letter-spacing: .02em;
+    }
+
+    .header-logo-sub {
+      font-size: .65rem;
+      font-weight: 400;
+      color: rgba(255,255,255,.5);
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .header-center {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .header-center-icon {
+      width: 34px; height: 34px;
+      background: rgba(201,165,52,.15);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .header-center-icon svg { width: 18px; height: 18px; fill: var(--gold); }
+
+    .header-page-title {
+      font-family: var(--font-display);
+      font-size: .9rem;
+      font-weight: 700;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: .1em;
+    }
+
+    .header-page-sub {
+      font-size: .68rem;
+      color: rgba(255,255,255,.4);
+      letter-spacing: .05em;
+      margin-top: 1px;
+    }
+
+    .header-back {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255,255,255,.65);
+      font-family: var(--font-display);
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 9px 18px;
+      border-radius: var(--radius);
+      border: 1.5px solid rgba(255,255,255,.2);
+      transition: color var(--transition), border-color var(--transition), background var(--transition);
+      white-space: nowrap;
+    }
+
+    .header-back:hover {
+      color: var(--gold);
+      border-color: rgba(201,165,52,.5);
+      background: rgba(201,165,52,.06);
+    }
+
+    .header-back svg { flex-shrink: 0; }
+
+    /* ===== IFRAME FULL-HEIGHT ===== */
+    .vitrine-wrapper {
+      flex: 1;
+      min-height: 0; /* essencial para flex funcionar corretamente */
+      overflow: hidden;
+    }
+
+    .vitrine-frame {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: none;
+      background: var(--white);
+    }
+
+    /* ===== MOBILE ===== */
+    @media (max-width: 600px) {
+      .header-page-title,
+      .header-page-sub { display: none; }
+
+      .header-back span { display: none; }
+      .header-back { padding: 9px 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header id="header" aria-label="Cabeçalho">
+    <div class="container">
+
+      <!-- Logo -->
+      <a href="index.html" class="header-logo" aria-label="Voltar à página inicial da Concretize">
+        <img src="logo.png" alt="Logo Concretize Revestimentos Especiais">
+        <div>
+          <div class="header-logo-text">Concretize</div>
+          <div class="header-logo-sub">Revestimentos Especiais</div>
+        </div>
+      </a>
+
+      <!-- Título central -->
+      <div class="header-center" aria-hidden="true">
+        <div class="header-center-icon">
+          <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg>
+        </div>
+        <div>
+          <div class="header-page-title">Vitrine online</div>
+          <div class="header-page-sub">Catálogo de produtos</div>
+        </div>
+      </div>
+
+      <!-- Botão voltar -->
+      <a href="index.html" class="header-back" aria-label="Voltar ao site principal">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+        <span>Voltar ao site</span>
+      </a>
+
+    </div>
+  </header>
+
+  <!-- ===== IFRAME ===== -->
+  <div class="vitrine-wrapper">
+    <iframe
+      src="https://concretizerevestimentosespeciais.egestor.com.br/vitrine/"
+      class="vitrine-frame"
+      title="Vitrine online — Concretize Revestimentos Especiais"
+      loading="eager"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+</body>
+</html>

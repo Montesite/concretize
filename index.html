@@ -1,0 +1,2400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concretize Revestimentos Especiais</title>
+  <meta name="description" content="Revestimentos cimentícios especiais em Caldas Novas/GO. Revestimentos, cobogós, bordas e pisos de piscina, e pedras naturais. Qualidade, estética e resistência em cada projeto.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#4F6272">
+  <link rel="canonical" href="https://concretize.com.br/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Concretize Revestimentos Especiais">
+  <meta property="og:description" content="Revestimentos cimentícios especiais em Caldas Novas/GO. Qualidade, estética e resistência em cada projeto.">
+  <meta property="og:image" content="logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://concretize.com.br/">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --petroleum: #4F6272;
+      --petroleum-dark: #3A4D5E;
+      --petroleum-light: #617687;
+      --petroleum-pale: #EEF1F4;
+      --gold: #C9A534;
+      --gold-dark: #A88828;
+      --gold-light: #D4B84A;
+      --white: #FFFFFF;
+      --off-white: #F8F7F4;
+      --gray-100: #F2F2F0;
+      --gray-200: #E5E4E0;
+      --gray-400: #9A9890;
+      --gray-600: #5A5855;
+      --dark: #1C2330;
+      --font-display: 'Raleway', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --header-h: 80px;
+      --radius: 6px;
+      --shadow-sm: 0 2px 8px rgba(0,0,0,.08);
+      --shadow-md: 0 4px 20px rgba(0,0,0,.12);
+      --shadow-lg: 0 8px 40px rgba(0,0,0,.16);
+      --transition: .3s ease;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--dark);
+      background: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      padding: 4px 14px;
+      border: 1px solid var(--gold);
+      border-radius: 2px;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--petroleum-dark);
+    }
+
+    .section-title span { color: var(--gold); }
+
+    .section-lead {
+      font-size: 1.05rem;
+      color: var(--gray-600);
+      max-width: 620px;
+      margin-top: 12px;
+      line-height: 1.75;
+    }
+
+    /* ===== HEADER ===== */
+    #header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: var(--header-h);
+      background: var(--petroleum-dark);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      box-shadow: 0 2px 16px rgba(0,0,0,.25);
+      transition: background var(--transition);
+    }
+
+    #header .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .header-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .header-logo img {
+      height: 52px;
+      width: 52px;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+
+    .header-logo-text {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--gold);
+      line-height: 1.1;
+      letter-spacing: .02em;
+    }
+
+    .header-logo-sub {
+      font-size: .65rem;
+      font-weight: 400;
+      color: rgba(255,255,255,.55);
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    nav a {
+      font-family: var(--font-display);
+      font-size: .82rem;
+      font-weight: 600;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.75);
+      padding: 8px 14px;
+      border-radius: var(--radius);
+      transition: color var(--transition), background var(--transition);
+    }
+
+    nav a:hover { color: var(--gold); background: rgba(201,165,52,.08); }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold);
+      color: var(--petroleum-dark) !important;
+      padding: 9px 20px !important;
+      border-radius: var(--radius) !important;
+      font-weight: 700 !important;
+      font-size: .82rem !important;
+      transition: background var(--transition), transform var(--transition) !important;
+    }
+
+    .header-cta:hover { background: var(--gold-dark) !important; transform: translateY(-1px); }
+
+    /* Mobile menu */
+    .menu-btn {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+    }
+
+    .menu-btn span {
+      display: block;
+      width: 24px; height: 2px;
+      background: var(--gold);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    .menu-btn.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .menu-btn.open span:nth-child(2) { opacity: 0; }
+    .menu-btn.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* ===== HERO ===== */
+    #hero {
+      padding-top: var(--header-h);
+      min-height: 100vh;
+      background-color: var(--petroleum-dark);
+      background-image: url('bg-hero.jpg');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 70% 60% at 80% 50%, rgba(201,165,52,.12) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 80% at 10% 80%, rgba(79,98,114,.6) 0%, transparent 60%),
+        rgba(28,35,48,.72);
+    }
+
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(201,165,52,.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(201,165,52,.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 420px;
+      gap: 60px;
+      align-items: center;
+      padding: 80px 0;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(201,165,52,.15);
+      border: 1px solid rgba(201,165,52,.3);
+      border-radius: 20px;
+      padding: 6px 16px;
+      margin-bottom: 24px;
+    }
+
+    .hero-badge span {
+      font-family: var(--font-display);
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .hero-badge-dot {
+      width: 6px; height: 6px;
+      background: var(--gold);
+      border-radius: 50%;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      font-weight: 900;
+      line-height: 1.05;
+      color: var(--white);
+      letter-spacing: -.01em;
+      margin-bottom: 20px;
+    }
+
+    h1 .gold { color: var(--gold); }
+
+    .hero-desc {
+      font-size: clamp(1rem, 1.5vw, 1.15rem);
+      color: rgba(255,255,255,.7);
+      max-width: 520px;
+      line-height: 1.75;
+      margin-bottom: 16px;
+    }
+
+    .hero-slogan {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-style: italic;
+      color: var(--gold-light);
+      margin-bottom: 40px;
+      opacity: .9;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--gold);
+      color: var(--petroleum-dark);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: .88rem;
+      letter-spacing: .04em;
+      padding: 14px 28px;
+      border-radius: var(--radius);
+      transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+      box-shadow: 0 4px 18px rgba(201,165,52,.35);
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(201,165,52,.45);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: rgba(255,255,255,.08);
+      color: var(--white);
+      border: 1.5px solid rgba(255,255,255,.35);
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: .88rem;
+      letter-spacing: .04em;
+      padding: 14px 28px;
+      border-radius: var(--radius);
+      transition: background var(--transition), border-color var(--transition), transform var(--transition);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255,255,255,.15);
+      border-color: rgba(255,255,255,.6);
+      transform: translateY(-2px);
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+      margin-top: 48px;
+    }
+
+    .hero-stat {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hero-stat-num {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .hero-stat-label {
+      font-size: .75rem;
+      color: rgba(255,255,255,.5);
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    /* Hero card */
+    .hero-card {
+      background: rgba(255,255,255,.05);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(201,165,52,.2);
+      border-radius: 12px;
+      padding: 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .hero-card-logo {
+      width: 100px;
+      height: 100px;
+      object-fit: contain;
+      margin: 0 auto;
+      border-radius: 50%;
+    }
+
+    .hero-card-title {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--gold);
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+
+    .hero-card-divider {
+      height: 1px;
+      background: rgba(201,165,52,.2);
+    }
+
+    .hero-card-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .hero-card-icon {
+      width: 36px;
+      height: 36px;
+      background: rgba(201,165,52,.15);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .hero-card-icon svg { width: 18px; height: 18px; fill: var(--gold); }
+
+    .hero-card-item-title {
+      font-family: var(--font-display);
+      font-size: .8rem;
+      font-weight: 700;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: .05em;
+    }
+
+    .hero-card-item-text {
+      font-size: .78rem;
+      color: rgba(255,255,255,.55);
+      margin-top: 2px;
+      line-height: 1.4;
+    }
+
+    /* ===== SOBRE ===== */
+    #sobre {
+      padding: 100px 0;
+      background-color: var(--white);
+      background-image: url('bg-sobre.jpg');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sobre-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .sobre-image-block {
+      position: relative;
+      padding-bottom: 64px;
+    }
+
+    .sobre-image-main {
+      width: 100%;
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, var(--petroleum-dark) 0%, var(--petroleum) 100%);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .sobre-image-content {
+      text-align: center;
+      padding: 40px;
+    }
+
+    .sobre-image-content img {
+      width: 140px;
+      height: 140px;
+      object-fit: contain;
+      margin: 0 auto 24px;
+      filter: brightness(1.1);
+    }
+
+    .sobre-image-year {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .sobre-image-desc {
+      font-size: .85rem;
+      color: rgba(255,255,255,.65);
+      margin-top: 6px;
+      line-height: 1.5;
+    }
+
+    .sobre-badge-float {
+      position: absolute;
+      bottom: -20px;
+      right: -20px;
+      background: var(--gold);
+      color: var(--petroleum-dark);
+      border-radius: 10px;
+      padding: 20px 24px;
+      box-shadow: var(--shadow-md);
+      text-align: center;
+    }
+
+    .sobre-badge-num {
+      font-family: var(--font-display);
+      font-size: 2.2rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .sobre-badge-text {
+      font-size: .72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      margin-top: 4px;
+      opacity: .8;
+    }
+
+    .sobre-content h2 { margin-bottom: 20px; }
+
+    .sobre-historia {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .sobre-historia p {
+      font-size: .95rem;
+      color: var(--gray-600);
+      line-height: 1.8;
+    }
+
+    .sobre-historia p strong {
+      color: var(--petroleum-dark);
+      font-weight: 600;
+    }
+
+    /* ===== MISSÃO/VISÃO/VALORES ===== */
+    #valores {
+      padding: 100px 0;
+      background-color: var(--petroleum-dark);
+      background-image: url('bg-valores.jpg');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #valores::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 100% 0%, rgba(201,165,52,.08) 0%, transparent 60%),
+        rgba(42,58,70,.80);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .valores-header {
+      text-align: center;
+      margin-bottom: 64px;
+    }
+
+    .valores-header .section-tag { border-color: rgba(201,165,52,.5); }
+
+    .valores-header .section-title {
+      color: var(--white);
+    }
+
+    .valores-header .section-lead {
+      color: rgba(255,255,255,.6);
+      margin: 12px auto 0;
+    }
+
+    .mvv-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 64px;
+    }
+
+    .mvv-card {
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(201,165,52,.15);
+      border-radius: 10px;
+      padding: 32px 28px;
+      position: relative;
+      overflow: hidden;
+      transition: border-color var(--transition), transform var(--transition);
+    }
+
+    .mvv-card:hover {
+      border-color: rgba(201,165,52,.4);
+      transform: translateY(-4px);
+    }
+
+    .mvv-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--gold);
+    }
+
+    .mvv-icon {
+      width: 52px; height: 52px;
+      background: rgba(201,165,52,.12);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .mvv-icon svg { width: 26px; height: 26px; fill: var(--gold); }
+
+    .mvv-title {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      margin-bottom: 12px;
+    }
+
+    .mvv-text {
+      font-size: .9rem;
+      color: rgba(255,255,255,.65);
+      line-height: 1.75;
+    }
+
+    /* Valores list */
+    .valores-list-title {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--white);
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .valores-list-title span { color: var(--gold); }
+
+    .valores-list {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .valor-item {
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 8px;
+      padding: 20px 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transition: background var(--transition), border-color var(--transition);
+    }
+
+    .valor-item:hover {
+      background: rgba(201,165,52,.07);
+      border-color: rgba(201,165,52,.25);
+    }
+
+    .valor-icon {
+      width: 8px; height: 8px;
+      background: var(--gold);
+      border-radius: 50%;
+      flex-shrink: 0;
+      margin-top: 7px;
+    }
+
+    .valor-item-title {
+      font-family: var(--font-display);
+      font-size: .82rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+
+    .valor-item-text {
+      font-size: .78rem;
+      color: rgba(255,255,255,.5);
+      line-height: 1.5;
+    }
+
+    /* ===== PRODUTOS ===== */
+    #produtos {
+      padding: 100px 0;
+      background-color: var(--off-white);
+      background-image: url('bg-produtos.jpg');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .produtos-header {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 56px;
+    }
+
+    .produtos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .produto-card {
+      background: var(--white);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--gray-200);
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .produto-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(201,165,52,.3);
+    }
+
+    .produto-card-visual {
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, var(--petroleum-dark), var(--petroleum));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .produto-card-visual::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 70% 30%, rgba(201,165,52,.15) 0%, transparent 60%);
+    }
+
+    .produto-card-icon {
+      width: 72px; height: 72px;
+      background: rgba(201,165,52,.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .produto-card-icon svg { width: 36px; height: 36px; fill: var(--gold); }
+
+    .produto-card-label {
+      position: absolute;
+      top: 14px; right: 14px;
+      background: var(--gold);
+      color: var(--petroleum-dark);
+      font-family: var(--font-display);
+      font-size: .65rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 2px;
+      z-index: 1;
+    }
+
+    .produto-card-body {
+      padding: 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .produto-card-title {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--petroleum-dark);
+      margin-bottom: 10px;
+    }
+
+    .produto-card-desc {
+      font-size: .875rem;
+      color: var(--gray-600);
+      line-height: 1.7;
+      flex: 1;
+    }
+
+    .produto-card-footer {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--gray-200);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .produto-card-tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      font-size: .68rem;
+      font-weight: 600;
+      color: var(--petroleum);
+      background: var(--petroleum-pale);
+      padding: 3px 9px;
+      border-radius: 2px;
+      letter-spacing: .04em;
+    }
+
+    .produto-card-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--gold-dark);
+      font-family: var(--font-display);
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+      transition: gap var(--transition), color var(--transition);
+    }
+
+    .produto-card-cta:hover { gap: 10px; color: var(--gold); }
+
+
+    /* ===== BACKGROUNDS DE SEÇÃO ===== */
+
+    /* Overlay sobre a imagem de fundo — preserva leitura do texto */
+    #sobre::before,
+    #produtos::before,
+    #diferenciais::before,
+    #contato::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    #sobre::before        { background: rgba(255,255,255,.82); }
+    #produtos::before     { background: rgba(248,247,244,.82); }
+    #diferenciais::before { background: rgba(255,255,255,.82); }
+    #contato::before      { background: rgba(248,247,244,.82); }
+
+    /* Garante que os containers fiquem acima do overlay */
+    #sobre > .container,
+    #produtos > .container,
+    #diferenciais > .container,
+    #contato > .container,
+    #footer > .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ===== IMAGENS NOS CARDS ===== */
+    .produto-card-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.32;
+      transition: opacity .5s ease, transform .6s ease;
+      z-index: 0;
+    }
+
+    .produto-card:hover .produto-card-bg {
+      opacity: 0.44;
+      transform: scale(1.05);
+    }
+
+    .produto-card-label { z-index: 2; }
+    .produto-card-icon { z-index: 2; }
+
+    /* ===== HERO COM IMAGEM ===== */
+    .hero-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.08;
+      z-index: 0;
+    }
+
+    .hero-bg { z-index: 1; }
+    .hero-grid { z-index: 2; }
+    .hero-content { z-index: 3; }
+
+    /* ===== SOBRE COM IMAGEM ===== */
+    .sobre-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.22;
+      transition: opacity .5s ease, transform .5s ease;
+    }
+
+    .sobre-image-main:hover .sobre-bg-img {
+      opacity: 0.3;
+      transform: scale(1.03);
+    }
+
+    .sobre-image-content { position: relative; z-index: 1; }
+
+    /* ===== DIFERENCIAIS ===== */
+    #diferenciais {
+      padding: 80px 0;
+      background-color: var(--white);
+      background-image: url('bg-sobre.jpg');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .diferenciais-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2px;
+      margin-top: 56px;
+    }
+
+    .diferencial-item {
+      padding: 36px 28px;
+      background: var(--gray-100);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 14px;
+      transition: background var(--transition);
+      position: relative;
+    }
+
+    .diferencial-item:hover { background: var(--petroleum-pale); }
+
+    .diferencial-item::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 28px;
+      width: 0; height: 2px;
+      background: var(--gold);
+      transition: width var(--transition);
+    }
+
+    .diferencial-item:hover::after { width: calc(100% - 56px); }
+
+    .diferencial-num {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .diferencial-title {
+      font-family: var(--font-display);
+      font-size: .92rem;
+      font-weight: 800;
+      color: var(--petroleum-dark);
+      text-transform: uppercase;
+      letter-spacing: .05em;
+    }
+
+    .diferencial-text {
+      font-size: .85rem;
+      color: var(--gray-600);
+      line-height: 1.65;
+    }
+
+    /* ===== CONTATO ===== */
+    #contato {
+      padding: 100px 0;
+      background-color: var(--off-white);
+      background-image: url('bg-contato.jpg');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contato-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+    }
+
+    .contato-info { display: flex; flex-direction: column; gap: 28px; }
+
+    .contato-info h2 { margin-bottom: 8px; }
+
+    .contato-items {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .contato-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 18px 20px;
+      background: var(--white);
+      border-radius: 8px;
+      border: 1px solid var(--gray-200);
+      transition: border-color var(--transition), transform var(--transition);
+    }
+
+    .contato-item:hover {
+      border-color: rgba(201,165,52,.4);
+      transform: translateX(4px);
+    }
+
+    .contato-item-icon {
+      width: 44px; height: 44px;
+      background: var(--petroleum-pale);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contato-item-icon svg { width: 22px; height: 22px; fill: var(--petroleum); }
+
+    .contato-item-label {
+      font-family: var(--font-display);
+      font-size: .72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      color: var(--gold-dark);
+      margin-bottom: 3px;
+    }
+
+    .contato-item-value {
+      font-size: .9rem;
+      color: var(--gray-600);
+      line-height: 1.5;
+    }
+
+    .contato-item-value a {
+      color: var(--petroleum);
+      transition: color var(--transition);
+    }
+
+    .contato-item-value a:hover { color: var(--gold-dark); }
+
+    .contato-wa-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #25D366;
+      color: var(--white);
+      padding: 14px 24px;
+      border-radius: 8px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: .9rem;
+      transition: background var(--transition), transform var(--transition);
+      width: fit-content;
+    }
+
+    .contato-wa-btn:hover { background: #1ebe59; transform: translateY(-2px); }
+
+    .contato-map {
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      height: 100%;
+      min-height: 420px;
+    }
+
+    .contato-map iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 420px;
+      border: 0;
+      display: block;
+    }
+
+    /* ===== FOOTER ===== */
+    #footer {
+      background-color: var(--dark);
+      background-image: url('bg-sobre.jpg');
+      background-size: cover;
+      background-position: center;
+      padding: 64px 0 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #footer::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(28,35,48,.80);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .footer-brand img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      border-radius: 50%;
+      margin-bottom: 16px;
+    }
+
+    .footer-brand-name {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--gold);
+      letter-spacing: .02em;
+      margin-bottom: 4px;
+    }
+
+    .footer-brand-sub {
+      font-size: .75rem;
+      color: rgba(255,255,255,.4);
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      margin-bottom: 16px;
+    }
+
+    .footer-brand-slogan {
+      font-size: .85rem;
+      font-style: italic;
+      color: rgba(255,255,255,.5);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 10px;
+    }
+
+    .footer-social-btn {
+      width: 38px; height: 38px;
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background var(--transition), border-color var(--transition);
+    }
+
+    .footer-social-btn:hover {
+      background: rgba(201,165,52,.15);
+      border-color: rgba(201,165,52,.35);
+    }
+
+    .footer-social-btn svg { width: 18px; height: 18px; fill: rgba(255,255,255,.65); }
+
+    .footer-col-title {
+      font-family: var(--font-display);
+      font-size: .78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      font-size: .875rem;
+      color: rgba(255,255,255,.5);
+      transition: color var(--transition), padding-left var(--transition);
+    }
+
+    .footer-links a:hover { color: rgba(255,255,255,.85); padding-left: 6px; }
+
+    .footer-contact-items {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-contact-item {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    .footer-contact-item svg {
+      width: 16px; height: 16px;
+      fill: var(--gold);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .footer-contact-item span {
+      font-size: .82rem;
+      color: rgba(255,255,255,.5);
+      line-height: 1.5;
+    }
+
+    .footer-bottom {
+      padding: 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-bottom-left {
+      font-size: .78rem;
+      color: rgba(255,255,255,.3);
+    }
+
+    .footer-bottom-cnpj {
+      font-size: .72rem;
+      color: rgba(255,255,255,.2);
+    }
+
+    /* ===== CARD VITRINE CTA ===== */
+    .vitrine-cta-card {
+      background: linear-gradient(135deg, var(--petroleum-dark) 0%, var(--petroleum) 100%);
+      border: 1.5px solid rgba(201,165,52,.35) !important;
+      text-decoration: none;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .vitrine-cta-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 70% at 80% 20%, rgba(201,165,52,.12) 0%, transparent 65%),
+        url('bg-produtos.jpg') center/cover no-repeat;
+      opacity: .18;
+      transition: opacity var(--transition);
+    }
+
+    .vitrine-cta-card:hover {
+      border-color: rgba(201,165,52,.7) !important;
+      transform: translateY(-6px);
+      box-shadow: 0 8px 40px rgba(201,165,52,.2) !important;
+    }
+
+    .vitrine-cta-card:hover::before { opacity: .28; }
+
+    .vitrine-cta-inner {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 48px 28px;
+      gap: 16px;
+      height: 100%;
+      min-height: 280px;
+    }
+
+    .vitrine-cta-icon {
+      width: 76px; height: 76px;
+      background: rgba(201,165,52,.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1.5px solid rgba(201,165,52,.25);
+      transition: background var(--transition), border-color var(--transition);
+    }
+
+    .vitrine-cta-card:hover .vitrine-cta-icon {
+      background: rgba(201,165,52,.25);
+      border-color: rgba(201,165,52,.5);
+    }
+
+    .vitrine-cta-title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--gold);
+      letter-spacing: .02em;
+    }
+
+    .vitrine-cta-desc {
+      font-size: .875rem;
+      color: rgba(255,255,255,.65);
+      line-height: 1.65;
+      max-width: 240px;
+    }
+
+    .vitrine-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold);
+      color: var(--petroleum-dark);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: .82rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      padding: 10px 22px;
+      border-radius: var(--radius);
+      margin-top: 4px;
+      transition: background var(--transition), transform var(--transition);
+    }
+
+    .vitrine-cta-card:hover .vitrine-cta-btn {
+      background: var(--gold-dark);
+      transform: translateX(3px);
+    }
+
+    /* Botão nav vitrine */
+    .nav-vitrine {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-display);
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      color: var(--gold) !important;
+      padding: 8px 14px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(201,165,52,.35);
+      background: rgba(201,165,52,.08);
+      transition: background var(--transition), border-color var(--transition);
+    }
+
+    .nav-vitrine:hover {
+      background: rgba(201,165,52,.18) !important;
+      border-color: rgba(201,165,52,.6);
+      color: var(--gold) !important;
+    }
+
+    /* Botão vitrine hero */
+    .btn-vitrine {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: rgba(201,165,52,.12);
+      color: var(--gold);
+      border: 1.5px solid rgba(201,165,52,.45);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: .88rem;
+      letter-spacing: .04em;
+      padding: 14px 28px;
+      border-radius: var(--radius);
+      transition: background var(--transition), border-color var(--transition), transform var(--transition);
+    }
+
+    .btn-vitrine:hover {
+      background: rgba(201,165,52,.22);
+      border-color: rgba(201,165,52,.75);
+      transform: translateY(-2px);
+    }
+
+
+    /* ===== WHATSAPP FLOAT ===== */
+    .wa-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 900;
+      width: 56px;
+      height: 56px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 18px rgba(0,0,0,.25);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .wa-float:hover {
+      transform: scale(1.08);
+      box-shadow: 0 6px 24px rgba(0,0,0,.32);
+    }
+
+    .wa-float svg { width: 30px; height: 30px; fill: white; }
+
+    /* ===== EFEITOS DE ANIMAÇÃO ===== */
+
+    /* --- Scroll Reveal --- */
+    .fade-up, .fade-left, .fade-right {
+      opacity: 0;
+      will-change: opacity, transform;
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .fade-up    { transform: translateY(32px); }
+    .fade-left  { transform: translateX(-40px); }
+    .fade-right { transform: translateX(40px); }
+    .fade-up.revealed,
+    .fade-left.revealed,
+    .fade-right.revealed { opacity: 1; transform: none; }
+
+    /* Escalonamento dos grids */
+    .mvv-grid    > .fade-up:nth-child(2)  { transition-delay: .12s; }
+    .mvv-grid    > .fade-up:nth-child(3)  { transition-delay: .24s; }
+    .valores-list > .fade-up:nth-child(2) { transition-delay: .06s; }
+    .valores-list > .fade-up:nth-child(3) { transition-delay: .12s; }
+    .valores-list > .fade-up:nth-child(4) { transition-delay: .18s; }
+    .valores-list > .fade-up:nth-child(5) { transition-delay: .24s; }
+    .valores-list > .fade-up:nth-child(6) { transition-delay: .30s; }
+    .valores-list > .fade-up:nth-child(7) { transition-delay: .36s; }
+    .valores-list > .fade-up:nth-child(8) { transition-delay: .42s; }
+    .produtos-grid > .fade-up:nth-child(2) { transition-delay: .10s; }
+    .produtos-grid > .fade-up:nth-child(3) { transition-delay: .20s; }
+    .produtos-grid > .fade-up:nth-child(4) { transition-delay: .10s; }
+    .produtos-grid > .fade-up:nth-child(5) { transition-delay: .20s; }
+    .produtos-grid > .fade-up:nth-child(6) { transition-delay: .30s; }
+    .diferenciais-grid > .fade-up:nth-child(2) { transition-delay: .12s; }
+    .diferenciais-grid > .fade-up:nth-child(3) { transition-delay: .24s; }
+    .diferenciais-grid > .fade-up:nth-child(4) { transition-delay: .36s; }
+    .contato-items > .fade-up:nth-child(2) { transition-delay: .08s; }
+    .contato-items > .fade-up:nth-child(3) { transition-delay: .16s; }
+    .contato-items > .fade-up:nth-child(4) { transition-delay: .24s; }
+    .contato-items > .fade-up:nth-child(5) { transition-delay: .32s; }
+
+    /* --- Hero badge pulse --- */
+    @keyframes pulse-dot {
+      0%,100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(201,165,52,.55); }
+      50%      { transform: scale(1.35); box-shadow: 0 0 0 6px rgba(201,165,52,0); }
+    }
+    .hero-badge-dot { animation: pulse-dot 2.4s ease-in-out infinite; }
+
+    /* --- Hero card float --- */
+    @keyframes float-card {
+      0%,100% { transform: translateY(0); }
+      50%      { transform: translateY(-10px); }
+    }
+    .hero-card { animation: float-card 5s ease-in-out infinite; }
+
+    /* --- Card shine sweep no hover --- */
+    .produto-card { position: relative; }
+    .produto-card::after {
+      content: '';
+      position: absolute;
+      top: 0; left: -80%;
+      width: 50%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.07), transparent);
+      transform: skewX(-15deg);
+      pointer-events: none;
+      z-index: 6;
+    }
+    .produto-card:hover::after { animation: card-shine .55s ease forwards; }
+    @keyframes card-shine { to { left: 140%; } }
+
+    /* ===== RESPONSIVE ===== */
+
+    /* ── Tablet largo: 1024px ── */
+    @media (max-width: 1024px) {
+      /* Hero */
+      .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 64px 0 80px;
+      }
+      .hero-card { display: none; }
+      .hero-badge { justify-content: center; }
+      .hero-actions { justify-content: center; }
+      .hero-stats { justify-content: center; }
+      .hero-desc { max-width: 100%; margin-left: auto; margin-right: auto; }
+
+      /* Produtos: 3 → 2 colunas */
+      .produtos-grid { grid-template-columns: repeat(2, 1fr); }
+
+      /* MVV: 3 → 1 coluna */
+      .mvv-grid { grid-template-columns: 1fr; gap: 16px; }
+
+      .valores-list     { grid-template-columns: repeat(2, 1fr); }
+      .diferenciais-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid      { grid-template-columns: 1.2fr 1fr; }
+    }
+
+    /* ── Mobile: 768px ── */
+    @media (max-width: 768px) {
+      :root { --header-h: 68px; }
+
+      /* Nav mobile */
+      nav {
+        display: none; flex-direction: column;
+        position: fixed; top: var(--header-h); left: 0; right: 0;
+        background: var(--petroleum-dark);
+        padding: 12px; gap: 4px;
+        border-bottom: 1px solid rgba(201,165,52,.15);
+        max-height: calc(100vh - var(--header-h));
+        overflow-y: auto;
+        z-index: 999;
+      }
+      nav.open { display: flex; }
+      nav a { font-size: .9rem; padding: 12px 16px; border-radius: 6px; }
+      .nav-vitrine {
+        border: none !important;
+        background: rgba(201,165,52,.1) !important;
+        justify-content: flex-start;
+      }
+      .header-cta { display: none !important; }
+      .menu-btn { display: flex; }
+
+      /* Padding das seções */
+      #sobre, #valores, #produtos, #diferenciais, #contato { padding: 72px 0; }
+      #footer { padding-top: 48px; }
+
+      /* Hero */
+      h1 { font-size: clamp(2rem, 9vw, 3.2rem); }
+      .hero-content { padding: 48px 0 64px; text-align: center; }
+      .hero-badge { justify-content: center; }
+      .hero-actions { justify-content: center; flex-wrap: wrap; }
+      .hero-stats { gap: 20px; justify-content: center; }
+      .hero-desc, .hero-slogan { max-width: 100%; }
+
+      /* Sobre */
+      .sobre-grid { grid-template-columns: 1fr; gap: 32px; }
+      .sobre-image-block { padding-bottom: 0; }
+      .sobre-badge-float {
+        position: static;
+        display: block;
+        width: fit-content;
+        margin: 14px 0 0 auto;
+      }
+      .sobre-image-main { aspect-ratio: 16/9; }
+
+      /* Produtos */
+      .produtos-header { grid-template-columns: 1fr; }
+      .produtos-grid { grid-template-columns: 1fr; }
+
+      /* Diferenciais */
+      .diferenciais-grid { grid-template-columns: repeat(2, 1fr); }
+
+      /* Contato */
+      .contato-grid { grid-template-columns: 1fr; gap: 40px; }
+      .contato-map, .contato-map iframe { min-height: 280px; }
+
+      /* Footer */
+      .footer-grid { grid-template-columns: 1fr; gap: 36px; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; gap: 8px; }
+    }
+
+    /* ── Mobile pequeno: 480px ── */
+    @media (max-width: 480px) {
+      #sobre, #valores, #produtos, #diferenciais, #contato { padding: 56px 0; }
+
+      h1 { font-size: clamp(1.85rem, 10vw, 2.6rem); }
+      .hero-content { padding: 40px 0 56px; }
+
+      .hero-actions { flex-direction: column; align-items: stretch; }
+      .btn-primary, .btn-outline, .btn-vitrine { justify-content: center; }
+      .hero-stats { flex-wrap: wrap; gap: 20px; }
+
+      .sobre-image-main { aspect-ratio: 4/3; }
+
+      .diferenciais-grid { grid-template-columns: 1fr; }
+      .valores-list { grid-template-columns: 1fr; }
+      .mvv-grid { gap: 12px; }
+
+      .contato-map, .contato-map iframe { min-height: 240px; }
+
+      .footer-grid { gap: 28px; }
+    }
+
+    /* ── Muito pequeno: 360px ── */
+    @media (max-width: 360px) {
+      :root { --header-h: 64px; }
+      .container { padding: 0 16px; }
+      h1 { font-size: 1.85rem; }
+      .hero-content { padding: 36px 0 48px; }
+      .hero-stats { gap: 16px; }
+      .hero-stat-num { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header id="header">
+    <div class="container">
+      <a href="#hero" class="header-logo" aria-label="Concretize Revestimentos Especiais - Início">
+        <img src="logo.png" alt="Logo Concretize Revestimentos Especiais">
+        <div>
+          <div class="header-logo-text">Concretize</div>
+          <div class="header-logo-sub">Revestimentos Especiais</div>
+        </div>
+      </a>
+
+      <nav id="main-nav" role="navigation" aria-label="Menu principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#valores">Valores</a>
+        <a href="#produtos">Produtos</a>
+        <a href="vitrine.html">Vitrine</a>
+        <a href="#contato">Contato</a>
+        <a href="vitrine.html" class="nav-vitrine" aria-label="Acessar vitrine online">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg>
+          Catálogo
+        </a>
+        <a href="https://wa.me/5564992020423" class="header-cta" target="_blank" rel="noopener noreferrer" aria-label="Falar via WhatsApp">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.534 5.865L.057 23.57a.75.75 0 00.918.919l5.771-1.484A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.695 9.695 0 01-4.942-1.355l-.354-.212-3.673.944.972-3.594-.23-.369A9.695 9.695 0 012.25 12c0-5.375 4.375-9.75 9.75-9.75S21.75 6.625 21.75 12 17.375 21.75 12 21.75z"/></svg>
+          WhatsApp
+        </a>
+      </nav>
+
+      <button class="menu-btn" id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" aria-label="Apresentação">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div>
+          <div class="hero-badge">
+            <div class="hero-badge-dot"></div>
+            <span>Caldas Novas, Goiás · Desde 2020</span>
+          </div>
+
+          <h1>Concretize<br><span class="gold">Revestimentos</span><br>Especiais</h1>
+
+          <h2 class="hero-desc">
+            Transformamos concreto em soluções arquitetônicas de alto valor estético, técnico e comercial — com excelência artesanal e inovação constante.
+          </h2>
+
+          <p class="hero-slogan">"Projetado para impressionar. Produzido para durar."</p>
+
+          <div class="hero-actions">
+            <a href="https://wa.me/5564992020423" class="btn-primary" target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento pelo WhatsApp">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.534 5.865L.057 23.57a.75.75 0 00.918.919l5.771-1.484A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.695 9.695 0 01-4.942-1.355l-.354-.212-3.673.944.972-3.594-.23-.369A9.695 9.695 0 012.25 12c0-5.375 4.375-9.75 9.75-9.75S21.75 6.625 21.75 12 17.375 21.75 12 21.75z"/></svg>
+              Solicitar orçamento
+            </a>
+            <a href="#produtos" class="btn-outline">
+              Ver produtos
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </a>
+            <a href="vitrine.html" class="btn-vitrine">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg>
+              Catálogo online
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span class="hero-stat-num" data-count>+5</span>
+              <span class="hero-stat-label">Anos de mercado</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num" data-count>5</span>
+              <span class="hero-stat-label">Linhas de produtos</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num" data-count>100%</span>
+              <span class="hero-stat-label">Qualidade garantida</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cartão lateral -->
+        <div class="hero-card" aria-hidden="true">
+          <img src="logo.png" alt="Concretize" class="hero-card-logo">
+          <div class="hero-card-title">Revestimentos cimentícios</div>
+          <div class="hero-card-divider"></div>
+
+          <div class="hero-card-item">
+            <div class="hero-card-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <div>
+              <div class="hero-card-item-title">Revestimentos & cobogós</div>
+              <div class="hero-card-item-text">Soluções cimentícias de alto desempenho estético</div>
+            </div>
+          </div>
+
+          <div class="hero-card-item">
+            <div class="hero-card-icon">
+              <svg viewBox="0 0 24 24"><path d="M3 17h18v2H3v-2zM3 5h18v2H3V5zm0 6h18v2H3v-2z"/></svg>
+            </div>
+            <div>
+              <div class="hero-card-item-title">Bordas e pisos de piscina</div>
+              <div class="hero-card-item-text">Resistência e beleza para ambientes aquáticos</div>
+            </div>
+          </div>
+
+          <div class="hero-card-item">
+            <div class="hero-card-icon">
+              <svg viewBox="0 0 24 24"><path d="M20 6H4c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 10H4V8h16v8z"/></svg>
+            </div>
+            <div>
+              <div class="hero-card-item-title">Pedras naturais</div>
+              <div class="hero-card-item-text">Travertino nacional de alta qualidade</div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/5564992020423" class="btn-primary" target="_blank" rel="noopener noreferrer" style="justify-content:center; margin-top:8px;">
+            Fale conosco agora
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section id="sobre" aria-labelledby="sobre-title" data-parallax>
+    <div class="container">
+      <div class="sobre-grid">
+        <!-- Imagem / visual -->
+        <div class="sobre-image-block fade-left">
+          <div class="sobre-image-main">
+            <img
+              src="bg-sobre-esq.jpg"
+              alt="Fabricação artesanal de revestimentos cimentícios"
+              class="sobre-bg-img"
+              loading="lazy"
+              onerror="this.remove()">
+            <div class="sobre-image-content">
+              <img src="logo.png" alt="Logo Concretize Revestimentos Especiais">
+              <div class="sobre-image-year">Desde julho de 2020</div>
+              <div class="sobre-image-desc">De uma garagem de 3×3 para grandes projetos em todo o Brasil</div>
+            </div>
+          </div>
+          <div class="sobre-badge-float">
+            <div class="sobre-badge-num" data-count>+5</div>
+            <div class="sobre-badge-text">Anos de<br>excelência</div>
+          </div>
+        </div>
+
+        <!-- Texto -->
+        <div class="sobre-content fade-right">
+          <span class="section-tag">Nossa história</span>
+          <h2 class="section-title" id="sobre-title">De uma garagem para <span>grandes projetos</span></h2>
+
+          <div class="sobre-historia">
+            <p>
+              A história da Concretize Revestimentos Especiais começou em <strong>julho de 2020</strong>, em plena pandemia. Na época, não existia estrutura, experiência no setor ou certeza sobre o futuro — apenas a necessidade de seguir em frente e a decisão de transformar dificuldade em oportunidade.
+            </p>
+            <p>
+              Foi dentro de uma <strong>pequena garagem de 3×3</strong> que tudo começou. Os primeiros meses foram marcados por desafios intensos: materiais perdidos, testes que não funcionavam e erros constantes. Mas desistir nunca foi uma opção.
+            </p>
+            <p>
+              Com dedicação diária, muito estudo e esforço contínuo, a Concretize cresceu. A <strong>primeira venda veio em setembro de 2020</strong>. Poucos meses depois, já era necessário mudar para um espaço maior. Em 2021 vieram o primeiro galpão e a primeira grande venda da empresa.
+            </p>
+            <p>
+              Hoje, seguimos investindo em inovação, atendimento técnico especializado e desenvolvimento de produtos que unem <strong>estética, resistência e personalidade</strong>. Cada projeto entregue representa parte da nossa trajetória.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MISSÃO / VISÃO / VALORES ===== -->
+  <section id="valores" aria-labelledby="valores-title" data-parallax>
+    <div class="container" style="position:relative;z-index:1;">
+      <div class="valores-header fade-up">
+        <span class="section-tag">Nossa identidade</span>
+        <h2 class="section-title" id="valores-title" style="color:var(--white);">Missão, visão e <span>valores</span></h2>
+        <p class="section-lead" style="color:rgba(255,255,255,.6);">Cada tijolo da nossa história foi construído sobre pilares que guiam cada decisão e cada entrega.</p>
+      </div>
+
+      <!-- MVV -->
+      <div class="mvv-grid">
+        <div class="mvv-card fade-up">
+          <div class="mvv-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          </div>
+          <div class="mvv-title">Missão</div>
+          <p class="mvv-text">Transformar ambientes através de revestimentos cimentícios especiais que unem estética, resistência e excelência técnica, entregando produtos de alta qualidade e construindo relações duradouras baseadas em confiança, transparência e compromisso.</p>
+        </div>
+
+        <div class="mvv-card fade-up">
+          <div class="mvv-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+          </div>
+          <div class="mvv-title">Visão</div>
+          <p class="mvv-text">Ser reconhecida como referência nacional em revestimentos cimentícios especiais, destacando-se pela inovação, qualidade dos produtos, atendimento diferenciado e capacidade de transformar desafios em crescimento sustentável.</p>
+        </div>
+
+        <div class="mvv-card fade-up">
+          <div class="mvv-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+          </div>
+          <div class="mvv-title">Valores</div>
+          <p class="mvv-text">Excelência em qualidade, transparência nas relações, comprometimento total com o cliente e evolução contínua. Nossa essência é construída sobre resiliência, parcerias fortes e organização operacional irrepreensível.</p>
+        </div>
+      </div>
+
+      <!-- Lista de valores -->
+      <h3 class="valores-list-title fade-up">Nossos <span>pilares</span></h3>
+      <div class="valores-list">
+        <div class="valor-item fade-up">
+          <div class="valor-icon"></div>
+          <div>
+            <div class="valor-item-title">Excelência em qualidade</div>
+            <div class="valor-item-text">Padrões elevados em cada etapa produtiva, com melhoria contínua.</div>
+          </div>
+        </div>
+        <div class="valor-item fade-up">
+          <div class="valor-icon"></div>
+          <div>
+            <div class="valor-item-title">Transparência e honestidade</div>
+            <div class="valor-item-text">Comunicação clara, ética e verdadeira em todas as relações.</div>
+          </div>
+        </div>
+        <div class="valor-item fade-up">
+          <div class="valor-icon"></div>
+          <div>
+            <div class="valor-item-title">Comprometimento com o cliente</div>
+            <div class="valor-item-text">Atendimento com proximidade, agilidade e responsabilidade.</div>
+          </div>
+        </div>
+        <div class="valor-item fade-up">
+          <div class="valor-icon"></div>
+          <div>
+            <div class="valor-item-title">Evolução contínua</div>
+            <div class="valor-item-text">Aprendizado constante, inovação e aperfeiçoamento técnico.</div>
+          </div>
+        </div>
+        <div class="valor-item fade-up">
+          <div class="valor-icon"></div>
+          <div>
+            <div class="valor-item-title">Resiliência</div>
+            <div class="valor-item-text">Persistência e força de vontade como essência da empresa.</div>
+          </div>
+        </div>
+        <div class="valor-item fade-up">
+          <div class="valor-icon"></div>
+          <div>
+            <div class="valor-item-title">Parcerias fortes</div>
+            <div class="valor-item-text">Relações duradouras com arquitetos, engenheiros e clientes.</div>
+          </div>
+        </div>
+        <div class="valor-item fade-up">
+          <div class="valor-icon"></div>
+          <div>
+            <div class="valor-item-title">Organização e eficiência</div>
+            <div class="valor-item-text">Disciplina operacional e otimização constante de processos.</div>
+          </div>
+        </div>
+        <div class="valor-item fade-up">
+          <div class="valor-icon"></div>
+          <div>
+            <div class="valor-item-title">Inovação permanente</div>
+            <div class="valor-item-text">Desenvolvimento de novas soluções para o mercado de revestimentos.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUTOS ===== -->
+  <section id="produtos" aria-labelledby="produtos-title" data-parallax>
+    <div class="container">
+      <div class="produtos-header">
+        <div class="fade-up">
+          <span class="section-tag">Portfólio</span>
+          <h2 class="section-title" id="produtos-title">Nossos <span>produtos</span></h2>
+          <p class="section-lead">Revestimentos cimentícios especiais fabricados com rigoroso controle de qualidade e pedras naturais selecionadas para projetos únicos.</p>
+        </div>
+        <a href="https://wa.me/5564992020423" class="btn-primary" target="_blank" rel="noopener noreferrer">
+          Solicitar catálogo
+        </a>
+      </div>
+
+      <div class="produtos-grid">
+
+        <!-- Revestimento -->
+        <div class="produto-card fade-up">
+          <div class="produto-card-visual">
+            <img
+              src="revestimento.jpg"
+              alt="Textura de revestimento cimentício"
+              class="produto-card-bg"
+              loading="lazy"
+              onerror="this.remove()">
+            <span class="produto-card-label">Cimentício</span>
+            <div class="produto-card-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z"/></svg>
+            </div>
+          </div>
+          <div class="produto-card-body">
+            <h3 class="produto-card-title">Revestimentos cimentícios</h3>
+            <p class="produto-card-desc">Revestimentos especiais com textura e acabamento únicos, desenvolvidos para transformar ambientes internos e externos com estética sofisticada e alta durabilidade.</p>
+            <div class="produto-card-footer">
+              <div class="produto-card-tags">
+                <span class="tag">Interno</span>
+                <span class="tag">Externo</span>
+              </div>
+              <a href="vitrine.html" class="produto-card-cta">
+                Consultar
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cobogó -->
+        <div class="produto-card fade-up">
+          <div class="produto-card-visual">
+            <img
+              src="cobogos.jpg"
+              alt="Cobogó cimentício decorativo em fachada"
+              class="produto-card-bg"
+              loading="lazy"
+              onerror="this.remove()">
+            <span class="produto-card-label">Design</span>
+            <div class="produto-card-icon">
+              <svg viewBox="0 0 24 24"><path d="M3 3h18v18H3V3zm2 2v14h14V5H5zm2 2h4v4H7V7zm6 0h4v4h-4V7zm-6 6h4v4H7v-4zm6 0h4v4h-4v-4z"/></svg>
+            </div>
+          </div>
+          <div class="produto-card-body">
+            <h3 class="produto-card-title">Cobogós cimentícios</h3>
+            <p class="produto-card-desc">Cobogós produzidos em concreto com desenhos variados, ideais para fachadas, divisórias e elementos decorativos que aliam ventilação, beleza arquitetônica e identidade visual.</p>
+            <div class="produto-card-footer">
+              <div class="produto-card-tags">
+                <span class="tag">Fachada</span>
+                <span class="tag">Decorativo</span>
+              </div>
+              <a href="vitrine.html" class="produto-card-cta">
+                Consultar
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bordas de piscina -->
+        <div class="produto-card fade-up">
+          <div class="produto-card-visual">
+            <img
+              src="bordas-piscina.jpg"
+              alt="Borda de piscina com revestimento cimentício"
+              class="produto-card-bg"
+              loading="lazy"
+              onerror="this.remove()">
+            <span class="produto-card-label">Piscina</span>
+            <div class="produto-card-icon">
+              <svg viewBox="0 0 24 24"><path d="M22 21c-1.11 0-1.73-.37-2.18-.64-.37-.22-.6-.36-1.15-.36-.56 0-.78.13-1.15.36-.46.27-1.07.64-2.18.64s-1.73-.37-2.18-.64c-.37-.22-.6-.36-1.15-.36-.56 0-.78.13-1.15.36-.46.27-1.08.64-2.19.64-1.11 0-1.73-.37-2.18-.64-.37-.22-.6-.36-1.15-.36-.56 0-.78.13-1.16.36-.44.27-1.05.64-2.16.64v-2c.56 0 .78-.13 1.15-.36.46-.27 1.08-.64 2.19-.64s1.73.37 2.18.64c.37.22.6.36 1.15.36.56 0 .78-.13 1.15-.36.46-.27 1.08-.64 2.19-.64s1.73.37 2.18.64c.37.22.6.36 1.15.36.56 0 .78-.13 1.15-.36.46-.27 1.07-.64 2.18-.64s1.73.37 2.18.64c.37.22.6.36 1.15.36v2zM22 17c-1.11 0-1.73-.37-2.18-.64-.37-.22-.6-.36-1.15-.36-.56 0-.78.13-1.15.36-.46.27-1.07.64-2.18.64s-1.73-.37-2.18-.64c-.37-.22-.6-.36-1.15-.36-.56 0-.78.13-1.15.36-.46.27-1.08.64-2.19.64-1.11 0-1.73-.37-2.18-.64-.37-.22-.6-.36-1.15-.36-.56 0-.78.13-1.16.36-.44.27-1.05.64-2.16.64v-2c.56 0 .78-.13 1.15-.36.46-.27 1.08-.64 2.19-.64s1.73.37 2.18.64c.37.22.6.36 1.15.36.56 0 .78-.13 1.15-.36.46-.27 1.08-.64 2.19-.64s1.73.37 2.18.64c.37.22.6.36 1.15.36.56 0 .78-.13 1.15-.36.46-.27 1.07-.64 2.18-.64s1.73.37 2.18.64c.37.22.6.36 1.15.36v2zm0-4.5c-1.11 0-1.73-.37-2.18-.64-.37-.22-.6-.36-1.15-.36-.56 0-.78.13-1.15.36-.46.27-1.07.64-2.18.64s-1.73-.37-2.18-.64c-.37-.22-.6-.36-1.15-.36-.56 0-.78.13-1.15.36-.46.27-1.08.64-2.19.64-1.11 0-1.73-.37-2.18-.64-.37-.22-.6-.36-1.15-.36-.56 0-.78.13-1.16.36-.44.27-1.05.64-2.16.64v-2c.56 0 .78-.13 1.15-.36.46-.27 1.08-.64 2.19-.64s1.73.37 2.18.64c.37.22.6.36 1.15.36.56 0 .78-.13 1.15-.36.46-.27 1.08-.64 2.19-.64s1.73.37 2.18.64c.37.22.6.36 1.15.36.56 0 .78-.13 1.15-.36.46-.27 1.07-.64 2.18-.64s1.73.37 2.18.64c.37.22.6.36 1.15.36v2zM8.67 12H5V3h14v9h-3.67C14.53 12 14 12 14 12H8.67zM7 5v5h10V5H7z"/></svg>
+            </div>
+          </div>
+          <div class="produto-card-body">
+            <h3 class="produto-card-title">Bordas de piscina</h3>
+            <p class="produto-card-desc">Bordas cimentícias projetadas para piscinas com acabamento refinado, antiderrapante e resistência à umidade contínua — segurança e elegância para seu projeto aquático.</p>
+            <div class="produto-card-footer">
+              <div class="produto-card-tags">
+                <span class="tag">Antiderrapante</span>
+                <span class="tag">Durável</span>
+              </div>
+              <a href="vitrine.html" class="produto-card-cta">
+                Consultar
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Piso de piscina -->
+        <div class="produto-card fade-up">
+          <div class="produto-card-visual">
+            <img
+              src="pisos-piscina.jpg"
+              alt="Piso de piscina com revestimento especial"
+              class="produto-card-bg"
+              loading="lazy"
+              onerror="this.remove()">
+            <span class="produto-card-label">Piscina</span>
+            <div class="produto-card-icon">
+              <svg viewBox="0 0 24 24"><path d="M3 5v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2zm16 14H5V5h14v14z"/></svg>
+            </div>
+          </div>
+          <div class="produto-card-body">
+            <h3 class="produto-card-title">Piso de piscina</h3>
+            <p class="produto-card-desc">Revestimento de piso para piscinas com alto padrão de resistência química e mecânica, texturas que garantem aderência e acabamentos que elevam o visual de qualquer projeto.</p>
+            <div class="produto-card-footer">
+              <div class="produto-card-tags">
+                <span class="tag">Alta resistência</span>
+                <span class="tag">Piscina</span>
+              </div>
+              <a href="vitrine.html" class="produto-card-cta">
+                Consultar
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Travertino -->
+        <div class="produto-card fade-up">
+          <div class="produto-card-visual">
+            <img
+              src="travertino.jpg"
+              alt="Pedra travertino nacional — textura natural"
+              class="produto-card-bg"
+              loading="lazy"
+              onerror="this.remove()">
+            <span class="produto-card-label">Pedras naturais</span>
+            <div class="produto-card-icon">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="var(--gold)"><path d="M12 3L2 12h3v9h6v-6h2v6h6v-9h3L12 3zm5 16h-2v-6H9v6H7v-7.81l5-4.5 5 4.5V19z"/></svg>
+            </div>
+          </div>
+          <div class="produto-card-body">
+            <h3 class="produto-card-title">Travertino nacional</h3>
+            <p class="produto-card-desc">Revenda de travertino nacional com seleção criteriosa das melhores peças — versátil, elegante e com padrão único de veios e tonalidades terrosas que conferem sofisticação a qualquer ambiente.</p>
+            <div class="produto-card-footer">
+              <div class="produto-card-tags">
+                <span class="tag">Pedra natural</span>
+                <span class="tag">Revenda</span>
+                <span class="tag">Premium</span>
+              </div>
+              <a href="vitrine.html" class="produto-card-cta">
+                Consultar
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card vitrine — CTA no espaço vazio da grade -->
+        <a href="vitrine.html" class="produto-card vitrine-cta-card fade-up" aria-label="Acessar vitrine online da Concretize">
+          <div class="vitrine-cta-inner">
+            <div class="vitrine-cta-icon">
+              <svg viewBox="0 0 24 24" width="38" height="38" fill="var(--gold)"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg>
+            </div>
+            <h3 class="vitrine-cta-title">Vitrine online</h3>
+            <p class="vitrine-cta-desc">Acesse nosso catálogo digital completo com produtos e preços atualizados em tempo real.</p>
+            <span class="vitrine-cta-btn">
+              Ver catálogo
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DIFERENCIAIS ===== -->
+  <section id="diferenciais" aria-labelledby="diferenciais-title" data-parallax>
+    <div class="container">
+      <div class="fade-up" style="text-align:center;margin-bottom:0;">
+        <span class="section-tag">Por que nos escolher</span>
+        <h2 class="section-title" id="diferenciais-title" style="text-align:center;">Nossos <span>diferenciais</span></h2>
+      </div>
+
+      <div class="diferenciais-grid">
+        <div class="diferencial-item fade-up">
+          <div class="diferencial-num">01</div>
+          <div class="diferencial-title">Fabricação própria</div>
+          <p class="diferencial-text">Controlamos todo o processo produtivo — da formulação ao acabamento — garantindo consistência e qualidade em cada lote.</p>
+        </div>
+        <div class="diferencial-item fade-up">
+          <div class="diferencial-num">02</div>
+          <div class="diferencial-title">Atendimento técnico</div>
+          <p class="diferencial-text">Nossa equipe oferece suporte especializado para arquitetos, engenheiros e construtoras em todas as etapas do projeto.</p>
+        </div>
+        <div class="diferencial-item fade-up">
+          <div class="diferencial-num">03</div>
+          <div class="diferencial-title">Inovação constante</div>
+          <p class="diferencial-text">Investimos continuamente em desenvolvimento de novas texturas, formatos e misturas para acompanhar as tendências do mercado.</p>
+        </div>
+        <div class="diferencial-item fade-up">
+          <div class="diferencial-num">04</div>
+          <div class="diferencial-title">Resultados comprovados</div>
+          <p class="diferencial-text">Desde 2020, entregamos projetos em todo o Brasil com alto índice de satisfação e recomendação por clientes e parceiros.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section id="contato" aria-labelledby="contato-title" data-parallax>
+    <div class="container">
+      <div class="contato-grid">
+        <!-- Info -->
+        <div class="contato-info">
+          <div class="fade-up">
+            <span class="section-tag">Fale conosco</span>
+            <h2 class="section-title" id="contato-title">Vamos transformar seu <span>projeto</span></h2>
+            <p class="section-lead">Entre em contato e converse com nossa equipe especializada. Atendemos arquitetos, engenheiros, construtores e particulares.</p>
+          </div>
+
+          <div class="contato-items">
+            <div class="contato-item fade-up">
+              <div class="contato-item-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              </div>
+              <div>
+                <div class="contato-item-label">Endereço</div>
+                <div class="contato-item-value">
+                  Rua Monte Castelo, QD 53 Lot 32<br>
+                  Jardim Serrano · Caldas Novas/GO<br>
+                  CEP 75.680-552
+                </div>
+              </div>
+            </div>
+
+            <div class="contato-item fade-up">
+              <div class="contato-item-icon">
+                <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              </div>
+              <div>
+                <div class="contato-item-label">Telefone / WhatsApp</div>
+                <div class="contato-item-value">
+                  <a href="https://wa.me/5564992020423">(64) 9.9202-0423</a><br>
+                  <a href="https://wa.me/5564992087070">(64) 9.9208-7070</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contato-item fade-up">
+              <div class="contato-item-icon">
+                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </div>
+              <div>
+                <div class="contato-item-label">E-mail</div>
+                <div class="contato-item-value">
+                  <a href="mailto:concretizedesignemconcreto@gmail.com">concretizedesignemconcreto@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contato-item fade-up">
+              <div class="contato-item-icon">
+                <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+              </div>
+              <div>
+                <div class="contato-item-label">Horário de atendimento</div>
+                <div class="contato-item-value">
+                  Segunda a sexta: 8h às 17h30<br>
+                  Sábado: com hora marcada
+                </div>
+              </div>
+            </div>
+
+            <div class="contato-item fade-up">
+              <div class="contato-item-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </div>
+              <div>
+                <div class="contato-item-label">Instagram</div>
+                <div class="contato-item-value">
+                  <a href="https://www.instagram.com/concretizerevestimentos" target="_blank" rel="noopener noreferrer">@concretizerevestimentos</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/5564992020423" class="contato-wa-btn" target="_blank" rel="noopener noreferrer" aria-label="Falar com a Concretize pelo WhatsApp">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.534 5.865L.057 23.57a.75.75 0 00.918.919l5.771-1.484A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.695 9.695 0 01-4.942-1.355l-.354-.212-3.673.944.972-3.594-.23-.369A9.695 9.695 0 012.25 12c0-5.375 4.375-9.75 9.75-9.75S21.75 6.625 21.75 12 17.375 21.75 12 21.75z"/></svg>
+            Chamar no WhatsApp
+          </a>
+        </div>
+
+        <!-- Mapa -->
+        <div class="contato-map fade-right">
+          <iframe
+            src="https://maps.google.com/maps?q=Rua+Monte+Castelo+Jardim+Serrano+Caldas+Novas+GO&output=embed"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Localização da Concretize Revestimentos Especiais em Caldas Novas/GO"
+            aria-label="Mapa de localização da Concretize Revestimentos Especiais">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer" aria-label="Rodapé">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Marca -->
+        <div class="footer-brand">
+          <img src="logo.png" alt="Logo Concretize Revestimentos Especiais">
+          <div class="footer-brand-name">Concretize</div>
+          <div class="footer-brand-sub">Revestimentos Especiais</div>
+          <div class="footer-brand-slogan">"Projetado para impressionar.<br>Produzido para durar."</div>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/concretizerevestimentos" class="footer-social-btn" target="_blank" rel="noopener noreferrer" aria-label="Instagram Concretize">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://wa.me/5564992020423" class="footer-social-btn" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Concretize">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.534 5.865L.057 23.57a.75.75 0 00.918.919l5.771-1.484A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.695 9.695 0 01-4.942-1.355l-.354-.212-3.673.944.972-3.594-.23-.369A9.695 9.695 0 012.25 12c0-5.375 4.375-9.75 9.75-9.75S21.75 6.625 21.75 12 17.375 21.75 12 21.75z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <div>
+          <div class="footer-col-title">Navegação</div>
+          <div class="footer-links">
+            <a href="#hero">Início</a>
+            <a href="#sobre">Sobre nós</a>
+            <a href="#valores">Missão e valores</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#diferenciais">Diferenciais</a>
+            <a href="#contato">Contato</a>
+          </div>
+        </div>
+
+        <!-- Contato -->
+        <div>
+          <div class="footer-col-title">Contato</div>
+          <div class="footer-contact-items">
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              <span>(64) 9.9202-0423<br>(64) 9.9208-7070</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <span>concretizedesignemconcreto<br>@gmail.com</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <span>Caldas Novas/GO<br>CEP 75.680-552</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="footer-bottom-left">© 2026 Concretize Revestimentos Especiais. Todos os direitos reservados.</span>
+        <span class="footer-bottom-cnpj">CNPJ: 66.903.476/0001-40</span>
+      </div>
+    </div>
+
+    <!-- Rodapé MonteSite - Atualização Automática -->
+    <div id="montesite-footer-badge"></div>
+    <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+  </footer>
+
+  <!-- ===== WHATSAPP FLUTUANTE ===== -->
+  <a href="https://wa.me/5564992020423" class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Falar com a Concretize pelo WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.534 5.865L.057 23.57a.75.75 0 00.918.919l5.771-1.484A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.695 9.695 0 01-4.942-1.355l-.354-.212-3.673.944.972-3.594-.23-.369A9.695 9.695 0 012.25 12c0-5.375 4.375-9.75 9.75-9.75S21.75 6.625 21.75 12 17.375 21.75 12 21.75z"/>
+    </svg>
+  </a>
+
+  <script>
+    // Menu mobile
+    const menuBtn = document.getElementById('menu-btn');
+    const mainNav = document.getElementById('main-nav');
+
+    menuBtn.addEventListener('click', () => {
+      const isOpen = mainNav.classList.toggle('open');
+      menuBtn.classList.toggle('open', isOpen);
+      menuBtn.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Fechar menu ao clicar em link
+    mainNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mainNav.classList.remove('open');
+        menuBtn.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Header scroll shadow
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.style.boxShadow = window.scrollY > 20
+        ? '0 2px 24px rgba(0,0,0,.35)'
+        : '0 2px 16px rgba(0,0,0,.25)';
+    }, { passive: true });
+
+    // ===== SCROLL REVEAL =====
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          revealObs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-up, .fade-left, .fade-right').forEach(el => {
+      revealObs.observe(el);
+    });
+
+    // ===== CONTADORES ANIMADOS =====
+    function animateCounter(el) {
+      const text = el.textContent.trim();
+      const m = text.match(/(\d+)/);
+      if (!m) return;
+      const num = parseInt(m[1]);
+      const pre = text.slice(0, text.indexOf(m[1]));
+      const suf = text.slice(text.indexOf(m[1]) + m[1].length);
+      const dur = 1400, t0 = performance.now();
+      (function step(now) {
+        const p = Math.min((now - t0) / dur, 1);
+        const e = 1 - Math.pow(1 - p, 3);
+        el.textContent = pre + Math.round(e * num) + suf;
+        if (p < 1) requestAnimationFrame(step);
+      })(t0);
+    }
+
+    const counterObs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          animateCounter(entry.target);
+          counterObs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.6 });
+
+    document.querySelectorAll('[data-count]').forEach(el => counterObs.observe(el));
+
+    // ===== PARALLAX =====
+    const pSections = document.querySelectorAll('[data-parallax]');
+    function runParallax() {
+      const vh = window.innerHeight;
+      pSections.forEach(s => {
+        const r = s.getBoundingClientRect();
+        const offset = ((r.top + r.height / 2) - vh / 2) * 0.18;
+        s.style.backgroundPositionY = 'calc(center + ' + (-offset) + 'px)';
+      });
+    }
+    if (pSections.length) {
+      window.addEventListener('scroll', runParallax, { passive: true });
+      runParallax();
+    }
+  </script>
+</body>
+</html>
