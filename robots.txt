@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://concretize.com.br/sitemap.xml
+Sitemap: https://concretizerevestimentos.com.br/sitemap.xml
